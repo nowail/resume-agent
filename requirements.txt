@@ -1,0 +1,24 @@
+# Core dependencies
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-community>=0.3.0
+langchain-huggingface>=0.0.1
+langchain-chroma>=0.1.0
+chromadb>=1.4.0
+sentence-transformers>=2.7.0
+
+# Document processing
+pypdf==3.17.4
+python-docx==1.1.0
+pdfplumber==0.10.3
+
+# Utilities
+python-dotenv==1.0.0
+pydantic>=2.7.4
+numpy==1.26.2
+pandas==2.1.4
+
+# Optional: For web interface
+streamlit==1.29.0
+fastapi==0.109.0
+uvicorn==0.27.0

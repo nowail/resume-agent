@@ -1,0 +1,32 @@
+# Dependencies and local data (mounted at runtime on AWS)
+venv/
+.venv/
+env/
+vector_store/
+resumes/
+
+# Git and IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# Env files (use AWS Secrets Manager / SSM in production)
+.env
+.env.*
+!.env.example
+
+# Docs and dev only
+docs/
+*.md
+!README.md
+
+# Tests and examples (optional: remove if you want them in image)
+tests/
+example.py
+*.egg-info/
+.eggs/
+dist/
+build/
